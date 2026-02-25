@@ -152,9 +152,11 @@ This project was developed as a technical interview assignment.
 
 ## 👤 Author
 
-*[Your Name]*  
-*[Your Portfolio Link]*  
-*[LinkedIn/GitHub Profile]*
+**Melkvi Tibor**
+- 🌐 Portfolio: [https://tibormelkvi.github.io/sajat-weboldal/](https://tibormelkvi.github.io/sajat-weboldal/)
+- 💼 LinkedIn: [https://www.linkedin.com/in/tibor-melkvi-8732b6303](https://www.linkedin.com/in/tibor-melkvi-8732b6303)
+- 🐙 GitHub: [https://github.com/tibormelkvi](https://github.com/tibormelkvi)
+- 📧 Email: [tibor.melkvi.szte@gmail.com](mailto:tibor.melkvi.szte@gmail.com)
 
 ---
 
