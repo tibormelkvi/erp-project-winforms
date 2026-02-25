@@ -130,7 +130,17 @@ Adatbázis/
 
 ## 📸 Screenshots
 
-*(Add screenshots here of: Login screen, Main form, Transaction entry, Reports view)*
+### Login Screen
+![Login](Media/screenshots/01-login.jpg)
+
+### Transaction Entry (Tétel Szerkesztő)
+![Transaction](Media/screenshots/02-tetel-szerkeszto.jpg)
+
+### Partner List (Partner Lista)
+![Partner List](Media/screenshots/03-partner-lista.jpg)
+
+### Sales Report (Kimutatás)
+![Report](Media/screenshots/04-kimutatas.png)
 
 ## 🎯 Development Highlights
 
